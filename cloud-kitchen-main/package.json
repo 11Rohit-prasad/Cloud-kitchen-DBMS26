@@ -1,0 +1,72 @@
+{
+  "name": "cloud-kitchen",
+  "private": true,
+  "workspaces": {
+    "packages": [
+      "apps/*",
+      "packages/*"
+    ],
+    "catalog": {
+      "dotenv": "^17.2.2",
+      "zod": "^4.1.13",
+      "@types/bun": "^1.3.4",
+      "@trpc/server": "^11.13.4",
+      "better-auth": "1.5.5",
+      "@types/express": "^5.0.1",
+      "lucide-react": "^0.546.0",
+      "next-themes": "^0.4.6",
+      "react": "^19.2.3",
+      "react-dom": "^19.2.3",
+      "sonner": "^2.0.5",
+      "@trpc/client": "^11.13.4",
+      "@types/react": "^19.2.10",
+      "@types/react-dom": "^19.2.3",
+      "tailwindcss": "^4.1.18"
+    }
+  },
+  "type": "module",
+  "scripts": {
+    "prepare": "husky",
+    "dev": "turbo dev",
+    "build": "turbo build",
+    "check-types": "turbo check-types",
+    "format": "prettier --write \"**/*.{ts,tsx,js,jsx,json,md,css}\"",
+    "format:check": "prettier --check \"**/*.{ts,tsx,js,jsx,json,md,css}\"",
+    "dev:web": "turbo -F web dev",
+    "dev:server": "turbo -F server dev",
+    "db:push": "turbo -F @cloud-kitchen/db db:push",
+    "db:studio": "turbo -F @cloud-kitchen/db db:studio",
+    "db:generate": "turbo -F @cloud-kitchen/db db:generate",
+    "db:migrate": "turbo -F @cloud-kitchen/db db:migrate",
+    "db:seed": "turbo -F @cloud-kitchen/db db:seed",
+    "prepare": "husky"
+  },
+  "dependencies": {
+    "@cloud-kitchen/env": "workspace:*",
+    "dotenv": "^17.3.1",
+    "lucide-react": "^1.7.0",
+    "react-hook-form": "^7.72.0",
+    "recharts": "^3.8.1",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@cloud-kitchen/config": "workspace:*",
+    "@types/bun": "catalog:",
+    "drizzle-kit": "^0.31.10",
+    "husky": "^9.1.7",
+    "lint-staged": "^16.4.0",
+    "prettier": "^3.8.1",
+    "prettier-plugin-tailwindcss": "^0.7.2",
+    "turbo": "^2.8.12",
+    "typescript": "^5"
+  },
+  "packageManager": "bun@1.3.11",
+  "lint-staged": {
+    "*.{ts,tsx,js,jsx}": [
+      "prettier --write"
+    ],
+    "*.{json,md,css}": [
+      "prettier --write"
+    ]
+  }
+}

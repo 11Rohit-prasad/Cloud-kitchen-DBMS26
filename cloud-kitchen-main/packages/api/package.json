@@ -1,0 +1,30 @@
+{
+  "name": "@cloud-kitchen/api",
+  "type": "module",
+  "exports": {
+    ".": {
+      "default": "./src/index.ts"
+    },
+    "./*": {
+      "default": "./src/*.ts"
+    }
+  },
+  "scripts": {},
+  "dependencies": {
+    "@cloud-kitchen/auth": "workspace:*",
+    "@cloud-kitchen/db": "workspace:*",
+    "@cloud-kitchen/env": "workspace:*",
+    "@trpc/client": "catalog:",
+    "@trpc/server": "catalog:",
+    "better-auth": "catalog:",
+    "dotenv": "catalog:",
+    "drizzle-orm": "^0.45.1",
+    "mysql2": "^3.14.0",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@cloud-kitchen/config": "workspace:*",
+    "@types/express": "catalog:",
+    "typescript": "^5"
+  }
+}

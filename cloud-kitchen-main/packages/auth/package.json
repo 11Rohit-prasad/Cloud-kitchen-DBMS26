@@ -1,0 +1,24 @@
+{
+  "name": "@cloud-kitchen/auth",
+  "type": "module",
+  "exports": {
+    ".": {
+      "default": "./src/index.ts"
+    },
+    "./*": {
+      "default": "./src/*.ts"
+    }
+  },
+  "scripts": {},
+  "dependencies": {
+    "@cloud-kitchen/db": "workspace:*",
+    "@cloud-kitchen/env": "workspace:*",
+    "better-auth": "catalog:",
+    "dotenv": "catalog:",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@cloud-kitchen/config": "workspace:*",
+    "typescript": "^5"
+  }
+}

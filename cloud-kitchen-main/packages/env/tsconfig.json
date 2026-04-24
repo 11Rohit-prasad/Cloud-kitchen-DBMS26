@@ -1,0 +1,3 @@
+{
+  "extends": "@cloud-kitchen/config/tsconfig.base.json"
+}

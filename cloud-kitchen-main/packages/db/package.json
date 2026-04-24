@@ -1,0 +1,32 @@
+{
+  "name": "@cloud-kitchen/db",
+  "type": "module",
+  "exports": {
+    ".": {
+      "default": "./src/index.ts"
+    },
+    "./*": {
+      "default": "./src/*.ts"
+    }
+  },
+  "scripts": {
+    "db:push": "drizzle-kit push",
+    "db:generate": "drizzle-kit generate",
+    "db:studio": "drizzle-kit studio",
+    "db:migrate": "drizzle-kit migrate",
+    "db:seed": "bun --env-file=../../apps/server/.env run src/seed.ts"
+  },
+  "dependencies": {
+    "@cloud-kitchen/env": "workspace:*",
+    "better-auth": "catalog:",
+    "dotenv": "catalog:",
+    "drizzle-orm": "^0.45.1",
+    "mysql2": "^3.14.0",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@cloud-kitchen/config": "workspace:*",
+    "drizzle-kit": "^0.31.8",
+    "typescript": "^5"
+  }
+}
